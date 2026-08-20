@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import heroAsset from "@/assets/hero.jpg.asset.json";
+import heroAsset from "@/assets/hero.jpg";
 import service1 from "@/assets/service1.jpg";
 import service2 from "@/assets/service2.jpg";
 import { WaIcon, TgIcon, TtIcon, Star, Check } from "./icons";
@@ -181,7 +181,7 @@ export default function SiteView({ variant }: { variant: VariantId }) {
             </div>
             <div className="hero__frame reveal" style={{ transform: `translateY(${py * -0.04}px)` }}>
               <div className="hero__glow" aria-hidden="true" />
-              <img src={heroAsset.url} alt={`صورة ${BRAND}`} loading="eager" decoding="async" />
+              <img src={heroAsset} alt={`صورة ${BRAND}`} loading="eager" decoding="async" />
             </div>
           </div>
         </section>
