@@ -156,7 +156,7 @@ export default function Reviews() {
                         type="button"
                         key={i}
                         className={`rv__pickbtn${i <= rating ? " is-on" : ""}`}
-                        onClick={() => setRating(i)}
+                        onClick={(e) => { e.preventDefault(); e.stopPropagation(); setRating(i); }}
                         aria-label={`${i} نجوم`}
                       >
                         <Star s={22} />
